@@ -22,10 +22,10 @@
         return new ArrayList<>(Arrays.asList(mn, mx));
     }
 }` |
-| **Estimated Time Complexity** | `O(N log N)` |
+| **Estimated Time Complexity** | `O(N)` |
 | **Estimated Space Complexity** | `O(N)` |
 | **Topics / Tags** | `Expected Complexities`, `Company TagsNPCI`, `Company Tags`, `NPCI`, `Topic TagsArrays`, `Topic Tags`, `Arrays`, `Related Articles` |
-| **Synchronized At** | `Sun, 29 Nov 2026 13:58:53 GMT` |
+| **Synchronized At** | `Sun, 29 Nov 2026 14:01:58 GMT` |
 
 ---
 
