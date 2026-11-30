@@ -1,0 +1,11 @@
+class Solution {
+  public:
+    void reverseInGroups(vector<int> &arr, int k) {
+        // code here
+        int n=arr.size();
+        for(int i=0;i<n;i+=k){
+            int end=min(i+k,n);
+            reverse(arr.begin()+i,arr.begin()+end);
+        }
+    }
+};
