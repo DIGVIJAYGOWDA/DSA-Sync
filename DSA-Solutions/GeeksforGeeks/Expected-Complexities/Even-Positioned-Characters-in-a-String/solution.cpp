@@ -1,14 +1,14 @@
 class Solution {
   public:
     string getEvenCharacters(string &s) {
-        
-        // code here
-        
         string result="";
-        for(int i=0;i<s.length();i+=2){
-            result.push_back(s[i]);
+        int n=s.length();
+        for(int i=0;i<n;i++){
+            if (i%2==0){
+                result=result+s[i];
+            }
         }
-         return result;
-    }
-   
+        
+        return result;
+        }
 };
