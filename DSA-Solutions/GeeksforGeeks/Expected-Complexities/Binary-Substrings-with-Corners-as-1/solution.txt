@@ -15,3 +15,6 @@ class Solution {
         
     }
 };
+
+
+//To calculate the number of substring use the formula n(n-1)/2;
