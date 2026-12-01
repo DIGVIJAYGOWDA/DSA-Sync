@@ -5,15 +5,15 @@ class Solution {
         int mini=arr[0];
         int maxi=arr[0];
         
-        for(int i=1;i<arr.size();i++){
-            if(arr[i]<mini){
-                mini=arr[i];
-            }
-            if(arr[i]>maxi){
+        for(int i=0;i<arr.size();i++){
+            if (arr[i]>maxi){
                 maxi=arr[i];
             }
+            if (arr[i]<mini){
+                mini=arr[i];
+            }
+            //Beware of the curly braces while returning the values.
         }
-        
         return {mini,maxi};
     }
   
