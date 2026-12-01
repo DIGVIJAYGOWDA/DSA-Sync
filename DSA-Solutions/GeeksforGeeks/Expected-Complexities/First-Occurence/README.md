@@ -14,7 +14,7 @@
 | **Estimated Time Complexity** | `O(N)` |
 | **Estimated Space Complexity** | `O(1)` |
 | **Topics / Tags** | `Expected Complexities`, `Company Tags`, `Amazon`, `Microsoft`, `Facebook`, `Qualcomm`, `Topic Tags`, `Strings`, `Pattern Searching`, `Design-Pattern`, `implementation`, `Related Interview Experiences`, `Qualcomm Interview Set 2`, `Related Articles` |
-| **Synchronized At** | `Sun, 29 Nov 2026 14:27:34 GMT` |
+| **Synchronized At** | `Tue, 01 Dec 2026 14:57:41 GMT` |
 
 ---
 
